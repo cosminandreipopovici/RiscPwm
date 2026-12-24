@@ -1,0 +1,1605 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sat May  6 12:26:31 2023
+# Process ID: 15500
+# Current directory: C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.runs/synth_1
+# Command line: vivado.exe -log RisCanFd.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RisCanFd.tcl
+# Log file: C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.runs/synth_1/RisCanFd.vds
+# Journal file: C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.runs/synth_1\vivado.jou
+# Running On: spx-p15v, OS: Windows, CPU Frequency: 2688 MHz, CPU Physical cores: 14, Host memory: 34044 MB
+#-----------------------------------------------------------
+source RisCanFd.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/utils_1/imports/synth_1/RisCanFd.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/utils_1/imports/synth_1/RisCanFd.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top RisCanFd -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13632
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+INFO: [Synth 8-11241] undeclared symbol 'dat16', assumed default net type 'wire' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:168]
+WARNING: [Synth 8-11065] parameter 's_IDLE' becomes localparam in 'uart_rx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_rx.v:45]
+WARNING: [Synth 8-11065] parameter 's_RX_START_BIT' becomes localparam in 'uart_rx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_rx.v:46]
+WARNING: [Synth 8-11065] parameter 's_RX_DATA_BITS' becomes localparam in 'uart_rx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_rx.v:47]
+WARNING: [Synth 8-11065] parameter 's_RX_STOP_BIT' becomes localparam in 'uart_rx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_rx.v:48]
+WARNING: [Synth 8-11065] parameter 's_CLEANUP' becomes localparam in 'uart_rx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_rx.v:49]
+WARNING: [Synth 8-11065] parameter 's_IDLE' becomes localparam in 'uart_tx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_tx.v:26]
+WARNING: [Synth 8-11065] parameter 's_TX_START_BIT' becomes localparam in 'uart_tx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_tx.v:27]
+WARNING: [Synth 8-11065] parameter 's_TX_DATA_BITS' becomes localparam in 'uart_tx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_tx.v:28]
+WARNING: [Synth 8-11065] parameter 's_TX_STOP_BIT' becomes localparam in 'uart_tx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_tx.v:29]
+WARNING: [Synth 8-11065] parameter 's_CLEANUP' becomes localparam in 'uart_tx' with formal parameter declaration list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_tx.v:30]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1221.879 ; gain = 407.906
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'RisCanFd' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/Sources_Project/RisCanFd.vhd:30]
+INFO: [Synth 8-638] synthesizing module 'ph_risc_v' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/risc_v.vhd:43]
+	Parameter PROGRAM_ADDRESS_WIDTH bound to: 12 - type: integer 
+	Parameter DATA_ADDRESS_WIDTH bound to: 12 - type: integer 
+	Parameter CPU_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter REGISTER_FILE_ADDRESS_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'register_file' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/register_file.vhd:27]
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter ADDRESS_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'register_file' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/register_file.vhd:27]
+INFO: [Synth 8-638] synthesizing module 'alu' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/alu.vhd:18]
+INFO: [Synth 8-6157] synthesizing module 'shift_module' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/shift_module.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'shift_module' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/shift_module.v:23]
+INFO: [Synth 8-256] done synthesizing module 'alu' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/alu.vhd:18]
+INFO: [Synth 8-638] synthesizing module 'control_unit' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/control_unit.vhd:50]
+WARNING: [Synth 8-614] signal 'funct7' is read in the process but is not in the sensitivity list [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/control_unit.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'control_unit' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/control_unit.vhd:50]
+INFO: [Synth 8-638] synthesizing module 'alu_control' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/alu_control.vhd:40]
+INFO: [Synth 8-256] done synthesizing module 'alu_control' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/alu_control.vhd:40]
+INFO: [Synth 8-6157] synthesizing module 'canfd_unit' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:23]
+INFO: [Synth 8-638] synthesizing module 'can_top_level' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_top_level.vhd:201]
+INFO: [Synth 8-638] synthesizing module 'rst_sync' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/rst_sync.vhd:94]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+INFO: [Synth 8-256] done synthesizing module 'rst_sync' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/rst_sync.vhd:94]
+INFO: [Synth 8-638] synthesizing module 'memory_registers' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/memory_registers.vhd:290]
+	Parameter G_SUP_FILTA bound to: 0 - type: bool 
+	Parameter G_SUP_FILTB bound to: 0 - type: bool 
+	Parameter G_SUP_FILTC bound to: 0 - type: bool 
+	Parameter G_SUP_RANGE bound to: 0 - type: bool 
+	Parameter G_SUP_TEST_REGISTERS bound to: 1 - type: bool 
+	Parameter G_SUP_TRAFFIC_CTRS bound to: 0 - type: bool 
+	Parameter G_TXT_BUFFER_COUNT bound to: 2 - type: integer 
+	Parameter G_INT_COUNT bound to: 12 - type: integer 
+	Parameter G_TRV_CTR_WIDTH bound to: 7 - type: integer 
+	Parameter G_DEVICE_ID bound to: 16'b1100101011111101 
+	Parameter G_VERSION_MINOR bound to: 8'b00000100 
+	Parameter G_VERSION_MAJOR bound to: 8'b00000010 
+	Parameter G_TECHNOLOGY bound to: 1 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'clk_gate' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/clk_gate.vhd:99]
+	Parameter G_TECHNOLOGY bound to: 1 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'clk_gate' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/clk_gate.vhd:99]
+INFO: [Synth 8-638] synthesizing module 'control_registers_reg_map' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:112]
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter ADDRESS_WIDTH bound to: 16 - type: integer 
+	Parameter REGISTERED_READ bound to: 1 - type: bool 
+	Parameter CLEAR_READ_DATA bound to: 0 - type: bool 
+	Parameter RESET_POLARITY bound to: 1'b0 
+	Parameter SUP_FILT_A bound to: 0 - type: bool 
+	Parameter SUP_TRAFFIC_CTRS bound to: 0 - type: bool 
+	Parameter SUP_RANGE bound to: 0 - type: bool 
+	Parameter SUP_FILT_C bound to: 0 - type: bool 
+	Parameter SUP_FILT_B bound to: 0 - type: bool 
+	Parameter address_width bound to: 6 - type: integer 
+	Parameter address_entries bound to: 39 - type: integer 
+	Parameter addr_vect bound to: 234'b100110100101100100100011100010100001100000011111011110011101011100011011011010011001011000010111010110010101010100010011010010010001010000001111001110001101001100001011001010001001001000000111000110000101000100000011000010000001000000 
+	Parameter registered_out bound to: 0 - type: bool 
+	Parameter reset_polarity bound to: 1'b0 
+INFO: [Synth 8-3491] module 'address_decoder' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/address_decoder.vhd:41' bound to instance 'address_decoder_control_registers_comp' of component 'address_decoder' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:126]
+INFO: [Synth 8-638] synthesizing module 'address_decoder' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/address_decoder.vhd:86]
+	Parameter address_width bound to: 6 - type: integer 
+	Parameter address_entries bound to: 39 - type: integer 
+	Parameter addr_vect bound to: 234'b100110100101100100100011100010100001100000011111011110011101011100011011011010011001011000010111010110010101010100010011010010010001010000001111001110001101001100001011001010001001001000000111000110000101000100000011000010000001000000 
+	Parameter registered_out bound to: 0 - type: bool 
+	Parameter reset_polarity bound to: 1'b0 
+INFO: [Synth 8-256] done synthesizing module 'address_decoder' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/address_decoder.vhd:86]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000001111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000001000010000 
+	Parameter auto_clear bound to: 16'b0000000000000001 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'mode_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:146]
+INFO: [Synth 8-638] synthesizing module 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000001111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000001000010000 
+	Parameter auto_clear bound to: 16'b0000000000000001 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000011111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000001000000000 
+	Parameter auto_clear bound to: 16'b0000000000000000 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'settings_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:170]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized1' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000011111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000001000000000 
+	Parameter auto_clear bound to: 16'b0000000000000000 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized1' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b00000000000000000000000011111110 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000000000011111110 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'command_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:194]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized3' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b00000000000000000000000011111110 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000000000011111110 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized3' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000000000 
+	Parameter auto_clear bound to: 16'b0000111111111111 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'int_stat_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:218]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized5' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000000000 
+	Parameter auto_clear bound to: 16'b0000111111111111 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized5' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000000000 
+	Parameter auto_clear bound to: 16'b0000111111111111 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'int_ena_set_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:242]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000000000 
+	Parameter auto_clear bound to: 16'b0000111111111111 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'int_ena_clr_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:266]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000000000 
+	Parameter auto_clear bound to: 16'b0000111111111111 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'int_mask_set_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:290]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000000000 
+	Parameter auto_clear bound to: 16'b0000111111111111 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'int_mask_clr_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:314]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b11111111111111111111111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00010000010100001010000110000101 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'btr_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:338]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized7' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b11111111111111111111111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00010000010100001010000110000101 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized7' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b11111111111110111110111110111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00010000001000000110000110000011 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'btr_fd_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:362]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized9' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b11111111111110111110111110111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00010000001000000110000110000011 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized9' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 8 - type: integer 
+	Parameter data_mask bound to: 8'b11111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 8'b01100000 
+	Parameter auto_clear bound to: 8'b00000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'ewl_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:386]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized11' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 8 - type: integer 
+	Parameter data_mask bound to: 8'b11111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 8'b01100000 
+	Parameter auto_clear bound to: 8'b00000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized11' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 8 - type: integer 
+	Parameter data_mask bound to: 8'b11111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 8'b10000000 
+	Parameter auto_clear bound to: 8'b00000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'erp_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:410]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized13' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 8 - type: integer 
+	Parameter data_mask bound to: 8'b11111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 8'b10000000 
+	Parameter auto_clear bound to: 8'b00000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized13' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b00000000000000000001111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000001111000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'ctr_pres_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:434]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized15' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b00000000000000000001111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000001111000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized15' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b1111111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000001111 
+	Parameter auto_clear bound to: 16'b0000000000000000 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'filter_control_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:706]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized17' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b1111111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000001111 
+	Parameter auto_clear bound to: 16'b0000000000000000 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized17' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 8 - type: integer 
+	Parameter data_mask bound to: 8'b00000001 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 8'b00000000 
+	Parameter auto_clear bound to: 8'b00000000 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'rx_settings_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:730]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized19' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 8 - type: integer 
+	Parameter data_mask bound to: 8'b00000001 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 8'b00000000 
+	Parameter auto_clear bound to: 8'b00000000 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized19' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter read_signalling bound to: 1 - type: bool 
+	Parameter write_signalling bound to: 0 - type: bool 
+	Parameter read_signalling_reg bound to: 0 - type: bool 
+	Parameter write_signalling_reg bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'access_signaller' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/access_signaler.vhd:40' bound to instance 'rx_data_access_signaller_comp' of component 'access_signaller' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:754]
+INFO: [Synth 8-638] synthesizing module 'access_signaller' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/access_signaler.vhd:90]
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter read_signalling bound to: 1 - type: bool 
+	Parameter write_signalling bound to: 0 - type: bool 
+	Parameter read_signalling_reg bound to: 0 - type: bool 
+	Parameter write_signalling_reg bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'access_signaller' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/access_signaler.vhd:90]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b1111111100000111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000000000 
+	Parameter auto_clear bound to: 16'b0000000000000111 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'tx_command_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:778]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized21' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b1111111100000111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000000000 
+	Parameter auto_clear bound to: 16'b0000000000000111 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized21' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b01110111011101110111011101110111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000001 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'tx_priority_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:802]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized23' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b01110111011101110111011101110111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000001 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized23' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000001111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000001010 
+	Parameter auto_clear bound to: 16'b0000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'ssp_cfg_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:826]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized25' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter data_mask bound to: 16'b0000001111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 16'b0000000000001010 
+	Parameter auto_clear bound to: 16'b0000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized25' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_out_width bound to: 32 - type: integer 
+	Parameter data_in_width bound to: 1248 - type: integer 
+	Parameter sel_width bound to: 6 - type: integer 
+	Parameter registered_out bound to: 1 - type: bool 
+	Parameter reset_polarity bound to: 1'b0 
+INFO: [Synth 8-3491] module 'data_mux' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/data_mux.vhd:74' bound to instance 'data_mux_control_registers_comp' of component 'data_mux' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:861]
+INFO: [Synth 8-638] synthesizing module 'data_mux' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/data_mux.vhd:132]
+	Parameter data_out_width bound to: 32 - type: integer 
+	Parameter data_in_width bound to: 1248 - type: integer 
+	Parameter sel_width bound to: 6 - type: integer 
+	Parameter registered_out bound to: 1 - type: bool 
+	Parameter reset_polarity bound to: 1'b0 
+INFO: [Synth 8-256] done synthesizing module 'data_mux' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/data_mux.vhd:132]
+INFO: [Synth 8-256] done synthesizing module 'control_registers_reg_map' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/control_registers_reg_map.vhd:112]
+INFO: [Synth 8-638] synthesizing module 'test_registers_reg_map' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/test_registers_reg_map.vhd:107]
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter ADDRESS_WIDTH bound to: 16 - type: integer 
+	Parameter REGISTERED_READ bound to: 1 - type: bool 
+	Parameter CLEAR_READ_DATA bound to: 0 - type: bool 
+	Parameter RESET_POLARITY bound to: 1'b0 
+	Parameter address_width bound to: 6 - type: integer 
+	Parameter address_entries bound to: 4 - type: integer 
+	Parameter addr_vect bound to: 24'b000011000010000001000000 
+	Parameter registered_out bound to: 0 - type: bool 
+	Parameter reset_polarity bound to: 1'b0 
+INFO: [Synth 8-3491] module 'address_decoder' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/address_decoder.vhd:41' bound to instance 'address_decoder_test_registers_comp' of component 'address_decoder' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/test_registers_reg_map.vhd:121]
+INFO: [Synth 8-638] synthesizing module 'address_decoder__parameterized1' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/address_decoder.vhd:86]
+	Parameter address_width bound to: 6 - type: integer 
+	Parameter address_entries bound to: 4 - type: integer 
+	Parameter addr_vect bound to: 24'b000011000010000001000000 
+	Parameter registered_out bound to: 0 - type: bool 
+	Parameter reset_polarity bound to: 1'b0 
+INFO: [Synth 8-256] done synthesizing module 'address_decoder__parameterized1' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/address_decoder.vhd:86]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b00000000000000000000000000000011 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000010 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'tst_control_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/test_registers_reg_map.vhd:141]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized27' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b00000000000000000000000000000011 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000010 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized27' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b00000000000011111111111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'tst_dest_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/test_registers_reg_map.vhd:165]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized29' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b00000000000011111111111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized29' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b11111111111111111111111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-3491] module 'memory_reg' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:41' bound to instance 'tst_wdata_reg_comp' of component 'memory_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/test_registers_reg_map.vhd:189]
+INFO: [Synth 8-638] synthesizing module 'memory_reg__parameterized31' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_width bound to: 32 - type: integer 
+	Parameter data_mask bound to: 32'b11111111111111111111111111111111 
+	Parameter reset_polarity bound to: 1'b0 
+	Parameter reset_value bound to: 32'b00000000000000000000000000000000 
+	Parameter auto_clear bound to: 32'b00000000000000000000000000000000 
+	Parameter is_lockable bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'memory_reg__parameterized31' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/memory_reg.vhd:95]
+	Parameter data_out_width bound to: 32 - type: integer 
+	Parameter data_in_width bound to: 128 - type: integer 
+	Parameter sel_width bound to: 6 - type: integer 
+	Parameter registered_out bound to: 1 - type: bool 
+	Parameter reset_polarity bound to: 1'b0 
+INFO: [Synth 8-3491] module 'data_mux' declared at 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/data_mux.vhd:74' bound to instance 'data_mux_test_registers_comp' of component 'data_mux' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/test_registers_reg_map.vhd:224]
+INFO: [Synth 8-638] synthesizing module 'data_mux__parameterized1' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/data_mux.vhd:132]
+	Parameter data_out_width bound to: 32 - type: integer 
+	Parameter data_in_width bound to: 128 - type: integer 
+	Parameter sel_width bound to: 6 - type: integer 
+	Parameter registered_out bound to: 1 - type: bool 
+	Parameter reset_polarity bound to: 1'b0 
+INFO: [Synth 8-256] done synthesizing module 'data_mux__parameterized1' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/data_mux.vhd:132]
+INFO: [Synth 8-256] done synthesizing module 'test_registers_reg_map' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/generated/test_registers_reg_map.vhd:107]
+INFO: [Synth 8-256] done synthesizing module 'memory_registers' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/memory_registers/memory_registers.vhd:290]
+INFO: [Synth 8-638] synthesizing module 'rx_buffer' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer.vhd:224]
+	Parameter G_RX_BUFF_SIZE bound to: 2048 - type: integer 
+	Parameter G_TECHNOLOGY bound to: 1 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'dff_arst' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dff_arst.vhd:100]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_RST_VAL bound to: 1'b0 
+INFO: [Synth 8-256] done synthesizing module 'dff_arst' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dff_arst.vhd:100]
+INFO: [Synth 8-638] synthesizing module 'mux2' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/mux2.vhd:103]
+INFO: [Synth 8-256] done synthesizing module 'mux2' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/mux2.vhd:103]
+INFO: [Synth 8-638] synthesizing module 'rx_buffer_fsm' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer_fsm.vhd:147]
+INFO: [Synth 8-256] done synthesizing module 'rx_buffer_fsm' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer_fsm.vhd:147]
+INFO: [Synth 8-638] synthesizing module 'rx_buffer_pointers' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer_pointers.vhd:169]
+	Parameter G_RX_BUFF_SIZE bound to: 2048 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'rx_buffer_pointers' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer_pointers.vhd:169]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer.vhd:605]
+INFO: [Synth 8-638] synthesizing module 'rx_buffer_ram' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer_ram.vhd:149]
+	Parameter G_RX_BUFF_SIZE bound to: 2048 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'inf_ram_wrapper' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/inf_ram_wrapper.vhd:134]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_WORD_WIDTH bound to: 32 - type: integer 
+	Parameter G_DEPTH bound to: 2048 - type: integer 
+	Parameter G_ADDRESS_WIDTH bound to: 12 - type: integer 
+	Parameter G_SYNC_READ bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'inf_ram_wrapper' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/inf_ram_wrapper.vhd:134]
+INFO: [Synth 8-256] done synthesizing module 'rx_buffer_ram' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer_ram.vhd:149]
+INFO: [Synth 8-256] done synthesizing module 'rx_buffer' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/rx_buffer/rx_buffer.vhd:224]
+INFO: [Synth 8-638] synthesizing module 'txt_buffer' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer.vhd:196]
+	Parameter G_TXT_BUFFER_COUNT bound to: 2 - type: integer 
+	Parameter G_ID bound to: 0 - type: integer 
+	Parameter G_TECHNOLOGY bound to: 1 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'txt_buffer_ram' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer_ram.vhd:151]
+	Parameter G_ID bound to: 0 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'inf_ram_wrapper__parameterized0' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/inf_ram_wrapper.vhd:134]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_WORD_WIDTH bound to: 32 - type: integer 
+	Parameter G_DEPTH bound to: 20 - type: integer 
+	Parameter G_ADDRESS_WIDTH bound to: 5 - type: integer 
+	Parameter G_SYNC_READ bound to: 1 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'inf_ram_wrapper__parameterized0' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/inf_ram_wrapper.vhd:134]
+INFO: [Synth 8-256] done synthesizing module 'txt_buffer_ram' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer_ram.vhd:151]
+INFO: [Synth 8-638] synthesizing module 'txt_buffer_fsm' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer_fsm.vhd:159]
+	Parameter G_ID bound to: 0 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'txt_buffer_fsm' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer_fsm.vhd:159]
+INFO: [Synth 8-256] done synthesizing module 'txt_buffer' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer.vhd:196]
+INFO: [Synth 8-638] synthesizing module 'txt_buffer__parameterized0' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer.vhd:196]
+	Parameter G_TXT_BUFFER_COUNT bound to: 2 - type: integer 
+	Parameter G_ID bound to: 1 - type: integer 
+	Parameter G_TECHNOLOGY bound to: 1 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'txt_buffer_ram__parameterized0' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer_ram.vhd:151]
+	Parameter G_ID bound to: 1 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'txt_buffer_ram__parameterized0' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer_ram.vhd:151]
+INFO: [Synth 8-638] synthesizing module 'txt_buffer_fsm__parameterized0' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer_fsm.vhd:159]
+	Parameter G_ID bound to: 1 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'txt_buffer_fsm__parameterized0' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer_fsm.vhd:159]
+INFO: [Synth 8-256] done synthesizing module 'txt_buffer__parameterized0' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/txt_buffer/txt_buffer.vhd:196]
+INFO: [Synth 8-638] synthesizing module 'tx_arbitrator' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/tx_arbitrator.vhd:186]
+	Parameter G_TXT_BUFFER_COUNT bound to: 2 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'priority_decoder' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/priority_decoder.vhd:124]
+	Parameter G_TXT_BUFFER_COUNT bound to: 2 - type: integer 
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/priority_decoder.vhd:207]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/priority_decoder.vhd:207]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/priority_decoder.vhd:207]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/priority_decoder.vhd:207]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/priority_decoder.vhd:252]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/priority_decoder.vhd:252]
+INFO: [Synth 8-256] done synthesizing module 'priority_decoder' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/priority_decoder.vhd:124]
+INFO: [Synth 8-638] synthesizing module 'tx_arbitrator_fsm' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/tx_arbitrator_fsm.vhd:175]
+INFO: [Synth 8-256] done synthesizing module 'tx_arbitrator_fsm' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/tx_arbitrator_fsm.vhd:175]
+INFO: [Synth 8-256] done synthesizing module 'tx_arbitrator' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/tx_arbitrator/tx_arbitrator.vhd:186]
+INFO: [Synth 8-638] synthesizing module 'frame_filters' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/frame_filters/frame_filters.vhd:178]
+	Parameter G_SUP_FILTA bound to: 0 - type: bool 
+	Parameter G_SUP_FILTB bound to: 0 - type: bool 
+	Parameter G_SUP_FILTC bound to: 0 - type: bool 
+	Parameter G_SUP_RANGE bound to: 0 - type: bool 
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/frame_filters/frame_filters.vhd:299]
+INFO: [Synth 8-638] synthesizing module 'bit_filter' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/frame_filters/bit_filter.vhd:118]
+	Parameter G_WIDTH bound to: 29 - type: integer 
+	Parameter G_IS_PRESENT bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'bit_filter' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/frame_filters/bit_filter.vhd:118]
+INFO: [Synth 8-638] synthesizing module 'range_filter' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/frame_filters/range_filter.vhd:120]
+	Parameter G_WIDTH bound to: 29 - type: integer 
+	Parameter G_IS_PRESENT bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'range_filter' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/frame_filters/range_filter.vhd:120]
+INFO: [Synth 8-256] done synthesizing module 'frame_filters' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/frame_filters/frame_filters.vhd:178]
+INFO: [Synth 8-638] synthesizing module 'int_manager' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/interrupt_manager/int_manager.vhd:173]
+	Parameter G_INT_COUNT bound to: 12 - type: integer 
+	Parameter G_TXT_BUFFER_COUNT bound to: 2 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'int_module' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/interrupt_manager/int_module.vhd:149]
+INFO: [Synth 8-256] done synthesizing module 'int_module' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/interrupt_manager/int_module.vhd:149]
+INFO: [Synth 8-256] done synthesizing module 'int_manager' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/interrupt_manager/int_manager.vhd:173]
+INFO: [Synth 8-638] synthesizing module 'can_core' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/can_core.vhd:323]
+	Parameter G_SAMPLE_TRIGGER_COUNT bound to: 2 - type: integer 
+	Parameter G_CTRL_CTR_WIDTH bound to: 9 - type: integer 
+	Parameter G_RETR_LIM_CTR_WIDTH bound to: 4 - type: integer 
+	Parameter G_ERR_VALID_PIPELINE bound to: 1 - type: bool 
+	Parameter G_CRC15_POL bound to: 16'b1100010110011001 
+	Parameter G_CRC17_POL bound to: 20'b00110110100001011011 
+	Parameter G_CRC21_POL bound to: 24'b001100000010100010011001 
+INFO: [Synth 8-638] synthesizing module 'protocol_control' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/protocol_control.vhd:457]
+	Parameter G_CTRL_CTR_WIDTH bound to: 9 - type: integer 
+	Parameter G_RETR_LIM_CTR_WIDTH bound to: 4 - type: integer 
+	Parameter G_ERR_VALID_PIPELINE bound to: 1 - type: bool 
+INFO: [Synth 8-638] synthesizing module 'endian_swapper' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/endian_swapper.vhd:117]
+	Parameter G_SWAP_GEN bound to: 1 - type: bool 
+	Parameter G_WORD_SIZE bound to: 4 - type: integer 
+	Parameter G_GROUP_SIZE bound to: 8 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'endian_swapper' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/endian_swapper.vhd:117]
+INFO: [Synth 8-638] synthesizing module 'protocol_control_fsm' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/protocol_control_fsm.vhd:569]
+INFO: [Synth 8-638] synthesizing module 'dlc_decoder' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dlc_decoder.vhd:104]
+INFO: [Synth 8-256] done synthesizing module 'dlc_decoder' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dlc_decoder.vhd:104]
+INFO: [Synth 8-256] done synthesizing module 'protocol_control_fsm' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/protocol_control_fsm.vhd:569]
+INFO: [Synth 8-638] synthesizing module 'control_counter' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/control_counter.vhd:159]
+	Parameter G_CTRL_CTR_WIDTH bound to: 9 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'control_counter' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/control_counter.vhd:159]
+INFO: [Synth 8-638] synthesizing module 'reintegration_counter' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/reintegration_counter.vhd:124]
+INFO: [Synth 8-256] done synthesizing module 'reintegration_counter' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/reintegration_counter.vhd:124]
+INFO: [Synth 8-638] synthesizing module 'retransmitt_counter' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/retransmitt_counter.vhd:136]
+	Parameter G_RETR_LIM_CTR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'retransmitt_counter' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/retransmitt_counter.vhd:136]
+INFO: [Synth 8-638] synthesizing module 'err_detector' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/err_detector.vhd:216]
+	Parameter G_ERR_VALID_PIPELINE bound to: 1 - type: bool 
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/err_detector.vhd:294]
+INFO: [Synth 8-256] done synthesizing module 'err_detector' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/err_detector.vhd:216]
+INFO: [Synth 8-638] synthesizing module 'tx_shift_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/tx_shift_reg.vhd:192]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/tx_shift_reg.vhd:242]
+INFO: [Synth 8-638] synthesizing module 'shift_reg_preload' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/shift_reg_preload.vhd:122]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_RESET_VALUE bound to: 32'b00000000000000000000000000000000 
+	Parameter G_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'shift_reg_preload' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/shift_reg_preload.vhd:122]
+INFO: [Synth 8-256] done synthesizing module 'tx_shift_reg' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/tx_shift_reg.vhd:192]
+INFO: [Synth 8-638] synthesizing module 'rx_shift_reg' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/rx_shift_reg.vhd:208]
+INFO: [Synth 8-638] synthesizing module 'shift_reg_byte' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/shift_reg_byte.vhd:127]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_RESET_VALUE bound to: 32'b00000000000000000000000000000000 
+	Parameter G_NUM_BYTES bound to: 4 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'shift_reg_byte' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/shift_reg_byte.vhd:127]
+INFO: [Synth 8-256] done synthesizing module 'rx_shift_reg' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/rx_shift_reg.vhd:208]
+INFO: [Synth 8-256] done synthesizing module 'protocol_control' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/protocol_control.vhd:457]
+INFO: [Synth 8-638] synthesizing module 'operation_control' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/operation_control.vhd:142]
+INFO: [Synth 8-256] done synthesizing module 'operation_control' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/operation_control.vhd:142]
+INFO: [Synth 8-638] synthesizing module 'fault_confinement' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/fault_confinement.vhd:200]
+INFO: [Synth 8-638] synthesizing module 'fault_confinement_fsm' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/fault_confinement_fsm.vhd:154]
+INFO: [Synth 8-256] done synthesizing module 'fault_confinement_fsm' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/fault_confinement_fsm.vhd:154]
+INFO: [Synth 8-638] synthesizing module 'err_counters' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/err_counters.vhd:167]
+INFO: [Synth 8-256] done synthesizing module 'err_counters' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/err_counters.vhd:167]
+INFO: [Synth 8-638] synthesizing module 'fault_confinement_rules' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/fault_confinement_rules.vhd:152]
+INFO: [Synth 8-256] done synthesizing module 'fault_confinement_rules' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/fault_confinement_rules.vhd:152]
+INFO: [Synth 8-256] done synthesizing module 'fault_confinement' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/fault_confinement.vhd:200]
+INFO: [Synth 8-638] synthesizing module 'can_crc' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/can_crc.vhd:190]
+	Parameter G_CRC15_POL bound to: 16'b1100010110011001 
+	Parameter G_CRC17_POL bound to: 20'b00110110100001011011 
+	Parameter G_CRC21_POL bound to: 24'b001100000010100010011001 
+INFO: [Synth 8-638] synthesizing module 'crc_calc' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/crc_calc.vhd:138]
+	Parameter G_CRC_WIDTH bound to: 15 - type: integer 
+	Parameter G_POLYNOMIAL bound to: 16'b1100010110011001 
+INFO: [Synth 8-256] done synthesizing module 'crc_calc' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/crc_calc.vhd:138]
+INFO: [Synth 8-638] synthesizing module 'crc_calc__parameterized0' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/crc_calc.vhd:138]
+	Parameter G_CRC_WIDTH bound to: 17 - type: integer 
+	Parameter G_POLYNOMIAL bound to: 20'b00110110100001011011 
+INFO: [Synth 8-256] done synthesizing module 'crc_calc__parameterized0' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/crc_calc.vhd:138]
+INFO: [Synth 8-638] synthesizing module 'crc_calc__parameterized1' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/crc_calc.vhd:138]
+	Parameter G_CRC_WIDTH bound to: 21 - type: integer 
+	Parameter G_POLYNOMIAL bound to: 24'b001100000010100010011001 
+INFO: [Synth 8-256] done synthesizing module 'crc_calc__parameterized1' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/crc_calc.vhd:138]
+INFO: [Synth 8-256] done synthesizing module 'can_crc' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/can_crc.vhd:190]
+INFO: [Synth 8-638] synthesizing module 'bit_stuffing' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/bit_stuffing.vhd:150]
+INFO: [Synth 8-638] synthesizing module 'dff_arst_ce' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dff_arst_ce.vhd:103]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_RST_VAL bound to: 1'b0 
+INFO: [Synth 8-256] done synthesizing module 'dff_arst_ce' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dff_arst_ce.vhd:103]
+INFO: [Synth 8-638] synthesizing module 'dff_arst_ce__parameterized0' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dff_arst_ce.vhd:103]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_RST_VAL bound to: 1'b1 
+INFO: [Synth 8-256] done synthesizing module 'dff_arst_ce__parameterized0' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dff_arst_ce.vhd:103]
+INFO: [Synth 8-256] done synthesizing module 'bit_stuffing' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/bit_stuffing.vhd:150]
+INFO: [Synth 8-638] synthesizing module 'bit_destuffing' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/bit_destuffing.vhd:152]
+INFO: [Synth 8-638] synthesizing module 'dff_arst__parameterized0' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dff_arst.vhd:100]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_RST_VAL bound to: 1'b1 
+INFO: [Synth 8-256] done synthesizing module 'dff_arst__parameterized0' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/dff_arst.vhd:100]
+INFO: [Synth 8-256] done synthesizing module 'bit_destuffing' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/bit_destuffing.vhd:152]
+INFO: [Synth 8-638] synthesizing module 'bus_traffic_counters' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/bus_traffic_counters.vhd:134]
+INFO: [Synth 8-256] done synthesizing module 'bus_traffic_counters' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/bus_traffic_counters.vhd:134]
+INFO: [Synth 8-638] synthesizing module 'trigger_mux' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/trigger_mux.vhd:183]
+	Parameter G_SAMPLE_TRIGGER_COUNT bound to: 2 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'trigger_mux' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/trigger_mux.vhd:183]
+INFO: [Synth 8-256] done synthesizing module 'can_core' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/can_core.vhd:323]
+INFO: [Synth 8-638] synthesizing module 'prescaler' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/prescaler.vhd:188]
+	Parameter G_TSEG1_NBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_TSEG2_NBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_BRP_NBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_SJW_NBT_WIDTH bound to: 5 - type: integer 
+	Parameter G_TSEG1_DBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_TSEG2_DBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_BRP_DBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_SJW_DBT_WIDTH bound to: 5 - type: integer 
+	Parameter G_SAMPLE_TRIGGER_COUNT bound to: 2 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'bit_time_cfg_capture' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/bit_time_cfg_capture.vhd:170]
+	Parameter G_TSEG1_NBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_TSEG2_NBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_BRP_NBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_SJW_NBT_WIDTH bound to: 5 - type: integer 
+	Parameter G_TSEG1_DBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_TSEG2_DBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_BRP_DBT_WIDTH bound to: 8 - type: integer 
+	Parameter G_SJW_DBT_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'bit_time_cfg_capture' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/bit_time_cfg_capture.vhd:170]
+INFO: [Synth 8-638] synthesizing module 'synchronisation_checker' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/synchronisation_checker.vhd:139]
+INFO: [Synth 8-256] done synthesizing module 'synchronisation_checker' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/synchronisation_checker.vhd:139]
+INFO: [Synth 8-638] synthesizing module 'bit_segment_meter' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/bit_segment_meter.vhd:273]
+	Parameter G_SJW_WIDTH bound to: 5 - type: integer 
+	Parameter G_TSEG1_WIDTH bound to: 8 - type: integer 
+	Parameter G_TSEG2_WIDTH bound to: 8 - type: integer 
+	Parameter G_BT_WIDTH bound to: 9 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'bit_segment_meter' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/bit_segment_meter.vhd:273]
+INFO: [Synth 8-638] synthesizing module 'bit_time_counters' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/bit_time_counters.vhd:142]
+	Parameter G_BT_WIDTH bound to: 9 - type: integer 
+	Parameter G_BRP_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'bit_time_counters' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/bit_time_counters.vhd:142]
+INFO: [Synth 8-638] synthesizing module 'segment_end_detector' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/segment_end_detector.vhd:148]
+INFO: [Synth 8-256] done synthesizing module 'segment_end_detector' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/segment_end_detector.vhd:148]
+INFO: [Synth 8-638] synthesizing module 'bit_time_fsm' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/bit_time_fsm.vhd:135]
+INFO: [Synth 8-256] done synthesizing module 'bit_time_fsm' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/bit_time_fsm.vhd:135]
+INFO: [Synth 8-638] synthesizing module 'trigger_generator' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/trigger_generator.vhd:157]
+	Parameter G_SAMPLE_TRIGGER_COUNT bound to: 2 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'trigger_generator' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/trigger_generator.vhd:157]
+INFO: [Synth 8-256] done synthesizing module 'prescaler' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/prescaler/prescaler.vhd:188]
+INFO: [Synth 8-638] synthesizing module 'bus_sampling' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/bus_sampling.vhd:200]
+	Parameter G_SSP_DELAY_SAT_VAL bound to: 255 - type: integer 
+	Parameter G_TX_CACHE_DEPTH bound to: 8 - type: integer 
+	Parameter G_TRV_CTR_WIDTH bound to: 7 - type: integer 
+	Parameter G_SSP_POS_WIDTH bound to: 8 - type: integer 
+	Parameter G_USE_SSP_SATURATION bound to: 1 - type: bool 
+	Parameter G_SSP_CTRS_WIDTH bound to: 15 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'sig_sync' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/sig_sync.vhd:100]
+	Parameter G_RESET_POLARITY bound to: 1'b0 
+	Parameter G_RESET_VALUE bound to: 1'b1 
+INFO: [Synth 8-256] done synthesizing module 'sig_sync' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/common_blocks/sig_sync.vhd:100]
+INFO: [Synth 8-638] synthesizing module 'trv_delay_measurement' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/trv_delay_meas.vhd:207]
+	Parameter G_TRV_CTR_WIDTH bound to: 7 - type: integer 
+	Parameter G_SSP_POS_WIDTH bound to: 8 - type: integer 
+	Parameter G_USE_SSP_SATURATION bound to: 1 - type: bool 
+	Parameter G_SSP_SATURATION_LVL bound to: 255 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'trv_delay_measurement' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/trv_delay_meas.vhd:207]
+INFO: [Synth 8-638] synthesizing module 'data_edge_detector' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/data_edge_detector.vhd:150]
+INFO: [Synth 8-256] done synthesizing module 'data_edge_detector' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/data_edge_detector.vhd:150]
+INFO: [Synth 8-638] synthesizing module 'ssp_generator' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/ssp_generator.vhd:138]
+	Parameter G_SSP_CTRS_WIDTH bound to: 15 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'ssp_generator' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/ssp_generator.vhd:138]
+INFO: [Synth 8-638] synthesizing module 'tx_data_cache' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/tx_data_cache.vhd:132]
+	Parameter G_TX_CACHE_DEPTH bound to: 8 - type: integer 
+	Parameter G_TX_CACHE_RST_VAL bound to: 1'b1 
+INFO: [Synth 8-256] done synthesizing module 'tx_data_cache' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/tx_data_cache.vhd:132]
+INFO: [Synth 8-638] synthesizing module 'bit_err_detector' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/bit_err_detector.vhd:141]
+INFO: [Synth 8-256] done synthesizing module 'bit_err_detector' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/bit_err_detector.vhd:141]
+INFO: [Synth 8-638] synthesizing module 'sample_mux' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/sample_mux.vhd:130]
+INFO: [Synth 8-256] done synthesizing module 'sample_mux' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/sample_mux.vhd:130]
+INFO: [Synth 8-256] done synthesizing module 'bus_sampling' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/bus_sampling/bus_sampling.vhd:200]
+INFO: [Synth 8-256] done synthesizing module 'can_top_level' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_top_level.vhd:201]
+INFO: [Synth 8-6155] done synthesizing module 'canfd_unit' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'SigWavy_E' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/SigWavy_E.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmController_E' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmController_E.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'PwmController_E' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmController_E.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlocks' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlocks.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'Reg32' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Cnt32.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Reg32' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Cnt32.v:23]
+INFO: [Synth 8-6157] synthesizing module 'AddressChecker' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/AddressChecker.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'AddressChecker' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/AddressChecker.v:23]
+INFO: [Synth 8-6157] synthesizing module 'CounterControl' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/CounterControl.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Comp_Cnt_LimTotal' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Comp_Cnt_LimTotal.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Comp_Cnt_LimTotal' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Comp_Cnt_LimTotal.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Comp_Cnt_LimUp' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Comp_Cnt_LimUp.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Comp_Cnt_LimUp' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Comp_Cnt_LimUp.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Comp_LimitsZero' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Comp_LimitsZero.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Comp_LimitsZero' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Comp_LimitsZero.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'CounterControl' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/CounterControl.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Reg1' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Reg1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Reg1' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/Reg1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized0' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized0' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized1' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized1' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized2' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized2' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized3' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized3' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized4' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized4' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized5' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized5' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized6' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized6' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized7' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized7' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized8' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized8' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized9' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized9' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized10' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized10' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized11' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized11' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized12' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 13 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized12' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized13' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 14 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized13' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized14' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 15 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized14' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized15' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized15' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized16' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 17 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized16' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized17' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized17' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized18' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 19 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized18' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized19' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 20 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized19' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized20' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 21 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized20' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized21' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 22 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized21' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized22' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 23 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized22' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized23' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 24 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized23' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized24' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 25 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized24' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized25' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 26 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized25' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized26' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 27 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized26' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized27' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 28 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized27' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized28' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 29 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized28' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized29' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 30 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized29' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6157] synthesizing module 'PwmBlock__parameterized30' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+	Parameter address bound to: 31 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlock__parameterized30' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlock.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'PwmBlocks' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/PwmBlocks.v:23]
+INFO: [Synth 8-6157] synthesizing module 'CanDataReader' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/CanDataReader.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'CanDataReader' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/CanDataReader.v:23]
+INFO: [Synth 8-6157] synthesizing module 'DataMemWritter' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/DataMemWritter.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'DataMemWritter' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/DataMemWritter.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'SigWavy_E' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/extension/SigWavy_E.v:23]
+INFO: [Synth 8-638] synthesizing module 'cfd_control' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/cfd_control.vhd:41]
+INFO: [Synth 8-256] done synthesizing module 'cfd_control' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/cfd_control.vhd:41]
+INFO: [Synth 8-638] synthesizing module 'pwm_control' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/newsrcs/pwm_control.vhd:11]
+INFO: [Synth 8-256] done synthesizing module 'pwm_control' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/newsrcs/pwm_control.vhd:11]
+INFO: [Synth 8-256] done synthesizing module 'ph_risc_v' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/risc_v.vhd:43]
+INFO: [Synth 8-638] synthesizing module 'program_memory' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/program_memory.vhd:27]
+	Parameter ADDRESS_WIDTH bound to: 12 - type: integer 
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'program_memory' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/program_memory.vhd:27]
+INFO: [Synth 8-638] synthesizing module 'data_memory' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/data_memory.vhd:37]
+	Parameter ADDRESS_WIDTH bound to: 12 - type: integer 
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'data_memory' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/data_memory.vhd:37]
+INFO: [Synth 8-6157] synthesizing module 'UartDebugger' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/UartDebugger.v:23]
+INFO: [Synth 8-6157] synthesizing module 'uart' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart.v:23]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_tx.v:15]
+	Parameter CLKS_PER_BIT bound to: 109 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_tx.v:15]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_rx.v:36]
+	Parameter CLKS_PER_BIT bound to: 109 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart_rx.v:36]
+INFO: [Synth 8-6155] done synthesizing module 'uart' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/uart.v:23]
+INFO: [Synth 8-6157] synthesizing module 'CommandTranslator' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/CommandTranslator.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'CommandTranslator' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/CommandTranslator.v:23]
+INFO: [Synth 8-6157] synthesizing module 'UWORDsender' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/UWORDsender.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'UWORDsender' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/UWORDsender.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Debugger' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/Debugger.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Debugger' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/Debugger.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'UartDebugger' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/UartDebugger.v:23]
+INFO: [Synth 8-6157] synthesizing module 'SevenSegDisplay' [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/SevenSegDisplay.v:24]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/SevenSegDisplay.v:38]
+INFO: [Synth 8-226] default block is never used [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/SevenSegDisplay.v:75]
+INFO: [Synth 8-6155] done synthesizing module 'SevenSegDisplay' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/SevenSegDisplay.v:24]
+INFO: [Synth 8-256] done synthesizing module 'RisCanFd' (0#1) [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/Sources_Project/RisCanFd.vhd:30]
+WARNING: [Synth 8-3936] Found unconnected internal register 'data_length_c_reg' and it is trimmed from '7' to '6' bits. [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/CTU_CAN_FD/can_core/protocol_control_fsm.vhd:946]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[0] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[1] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[2] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[3] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[4] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[5] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[6] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[7] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[8] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[9] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[10] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[11] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[12] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[13] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[14] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[15] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[16] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[17] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[18] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[19] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element frame_content_reg[20] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:386]
+WARNING: [Synth 8-6014] Unused sequential element id_ex_reg_reg[control_mem_read] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/risc_v.vhd:268]
+WARNING: [Synth 8-6014] Unused sequential element ex_mem_reg_reg[control_mem_read] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/HP_RISC_V/risc_v.vhd:269]
+WARNING: [Synth 8-6014] Unused sequential element started_reg was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/CommandTranslator.v:54]
+WARNING: [Synth 8-6014] Unused sequential element BytesReceived_reg[7] was removed.  [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/CommandTranslator.v:57]
+WARNING: [Synth 8-7129] Port address[1] in module program_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port address[0] in module program_memory is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1023] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1022] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1021] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1020] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1019] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1018] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1017] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1016] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1015] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1014] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1013] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1012] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1011] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1010] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1009] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1008] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1007] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1006] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1005] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1004] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1003] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1002] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1001] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[1000] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[999] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[998] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[997] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[996] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[995] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[994] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[993] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[992] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[991] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[990] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[989] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[988] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[987] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[986] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[985] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[984] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[983] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[982] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[981] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[980] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[979] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[978] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[977] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[976] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[975] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[974] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[973] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[972] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[971] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[970] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[969] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[968] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[967] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[966] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[965] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[964] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[963] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[962] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[961] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[960] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[959] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[958] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[957] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[956] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[955] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[954] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[953] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[952] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[951] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[950] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[949] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[948] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[947] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[946] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[945] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[944] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[943] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[942] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[941] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[940] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[939] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[938] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[937] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[936] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[935] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[934] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[933] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[932] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[931] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[930] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[929] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[928] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[927] in module bus_sampling is either unconnected or has no load
+WARNING: [Synth 8-7129] Port drv_bus[926] in module bus_sampling is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1444.508 ; gain = 630.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1444.508 ; gain = 630.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1444.508 ; gain = 630.535
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.431 . Memory (MB): peak = 1444.508 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/constrs_1/imports/Sources_Project/constraints.xdc]
+Finished Parsing XDC File [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/constrs_1/imports/Sources_Project/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/constrs_1/imports/Sources_Project/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/RisCanFd_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/RisCanFd_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1557.738 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 1557.738 ; gain = 0.000
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1557.738 ; gain = 743.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1557.738 ; gain = 743.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1557.738 ; gain = 743.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1557.738 ; gain = 743.766
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6702] IncrSynth : Over 50% of partitions are impacted by design changes. Reverting to default synthesis
+WARNING: [Synth 8-6702] IncrSynth : Reverting to default synthesis
+ph_risc_v__GC0PwmBlocks__GB2PwmBlocks__GB1PwmBlocks__GB0data_mux__GB2data_mux__GB0---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1557.738 ; gain = 743.766
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'curr_state_reg' in module 'rx_buffer_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'curr_state_reg' in module 'txt_buffer_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'curr_state_reg' in module 'txt_buffer_fsm__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'curr_state_reg' in module 'tx_arbitrator_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'curr_state_reg' in module 'operation_control'
+INFO: [Synth 8-802] inferred FSM for state register 'curr_state_reg' in module 'fault_confinement_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'bit_time_fsm'
+WARNING: [Synth 8-3936] Found unconnected internal register 'payload_addr_reg' and it is trimmed from '32' to '16' bits. [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/canfd_unit.v:585]
+INFO: [Synth 8-802] inferred FSM for state register 'r_SM_Main_reg' in module 'uart_tx'
+WARNING: [Synth 8-3936] Found unconnected internal register 'byte0_reg' and it is trimmed from '32' to '8' bits. [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/UWORDsender.v:169]
+WARNING: [Synth 8-3936] Found unconnected internal register 'byte1_reg' and it is trimmed from '32' to '8' bits. [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/UWORDsender.v:168]
+WARNING: [Synth 8-3936] Found unconnected internal register 'byte2_reg' and it is trimmed from '32' to '8' bits. [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/UWORDsender.v:167]
+WARNING: [Synth 8-3936] Found unconnected internal register 'byte3_reg' and it is trimmed from '32' to '8' bits. [C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.srcs/sources_1/imports/RiscCanFd/UWORDsender.v:166]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              s_rxb_idle |                              000 |                              000
+s_rxb_store_frame_format |                              001 |                              001
+  s_rxb_store_identifier |                              010 |                              010
+       s_rxb_skip_ts_low |                              011 |                              011
+      s_rxb_skip_ts_high |                              100 |                              100
+        s_rxb_store_data |                              101 |                              111
+  s_rxb_store_end_ts_low |                              110 |                              101
+ s_rxb_store_end_ts_high |                              111 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'curr_state_reg' using encoding 'sequential' in module 'rx_buffer_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             s_txt_empty |                              000 |                              000
+            s_txt_failed |                              101 |                              101
+             s_txt_ready |                              001 |                              001
+           s_txt_tx_prog |                              011 |                              010
+           s_txt_ab_prog |                              010 |                              011
+                s_txt_ok |                              110 |                              100
+           s_txt_aborted |                              100 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'curr_state_reg' using encoding 'sequential' in module 'txt_buffer_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             s_txt_empty |                              000 |                              000
+            s_txt_failed |                              101 |                              101
+             s_txt_ready |                              001 |                              001
+           s_txt_tx_prog |                              011 |                              010
+           s_txt_ab_prog |                              010 |                              011
+                s_txt_ok |                              110 |                              100
+           s_txt_aborted |                              100 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'curr_state_reg' using encoding 'sequential' in module 'txt_buffer_fsm__parameterized0'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+        s_arb_sel_low_ts |                              000 |                              001
+        s_arb_sel_upp_ts |                              001 |                              010
+           s_arb_sel_ffw |                              010 |                              011
+           s_arb_sel_idw |                              011 |                              100
+         s_arb_validated |                              100 |                              101
+            s_arb_locked |                              101 |                              110
+              s_arb_idle |                              110 |                              000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'curr_state_reg' using encoding 'sequential' in module 'tx_arbitrator_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                s_oc_off |                               00 |                               00
+               s_oc_idle |                               01 |                               01
+           s_oc_receiver |                               10 |                               11
+        s_oc_transmitter |                               11 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'curr_state_reg' using encoding 'sequential' in module 'operation_control'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+            s_fc_bus_off |                               00 |                               10
+         s_fc_err_active |                               01 |                               00
+        s_fc_err_passive |                               10 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'curr_state_reg' using encoding 'sequential' in module 'fault_confinement_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              s_bt_reset |                              001 |                               10
+              s_bt_tseg1 |                              010 |                               00
+              s_bt_tseg2 |                              100 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'bit_time_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  s_IDLE |                              000 |                              000
+          s_TX_START_BIT |                              001 |                              001
+          s_TX_DATA_BITS |                              010 |                              010
+           s_TX_STOP_BIT |                              011 |                              011
+               s_CLEANUP |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'r_SM_Main_reg' using encoding 'sequential' in module 'uart_tx'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1557.738 ; gain = 743.766
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : Change is too high
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 32    
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 3     
+	   2 Input   15 Bit       Adders := 2     
+	   2 Input   12 Bit       Adders := 5     
+	   2 Input   11 Bit       Adders := 4     
+	   2 Input   10 Bit       Adders := 3     
+	   2 Input    9 Bit       Adders := 9     
+	   3 Input    9 Bit       Adders := 2     
+	   3 Input    8 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 4     
+	   2 Input    7 Bit       Adders := 2     
+	   2 Input    6 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 5     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 10    
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input     21 Bit         XORs := 1     
+	   2 Input     17 Bit         XORs := 1     
+	   2 Input     15 Bit         XORs := 1     
+	   3 Input      1 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 3     
++---Registers : 
+	               64 Bit    Registers := 1     
+	               32 Bit    Registers := 76    
+	               29 Bit    Registers := 2     
+	               21 Bit    Registers := 1     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 8     
+	               15 Bit    Registers := 2     
+	               12 Bit    Registers := 6     
+	               11 Bit    Registers := 4     
+	               10 Bit    Registers := 3     
+	                9 Bit    Registers := 7     
+	                8 Bit    Registers := 30    
+	                7 Bit    Registers := 8     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 19    
+	                4 Bit    Registers := 10    
+	                3 Bit    Registers := 11    
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 306   
++---RAMs : 
+	              64K Bit	(2048 X 32 bit)          RAMs := 1     
+	              640 Bit	(20 X 32 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input   39 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 189   
+	  24 Input   32 Bit        Muxes := 1     
+	  12 Input   32 Bit        Muxes := 1     
+	   4 Input   32 Bit        Muxes := 3     
+	   8 Input   32 Bit        Muxes := 4     
+	   5 Input   32 Bit        Muxes := 1     
+	   2 Input   21 Bit        Muxes := 4     
+	   2 Input   17 Bit        Muxes := 2     
+	   2 Input   16 Bit        Muxes := 38    
+	  24 Input   16 Bit        Muxes := 1     
+	   6 Input   16 Bit        Muxes := 1     
+	   8 Input   16 Bit        Muxes := 2     
+	   2 Input   15 Bit        Muxes := 4     
+	   2 Input   12 Bit        Muxes := 14    
+	  24 Input   12 Bit        Muxes := 2     
+	   2 Input   11 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 18    
+	  39 Input    9 Bit        Muxes := 1     
+	   3 Input    9 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 15    
+	   6 Input    8 Bit        Muxes := 1     
+	  14 Input    8 Bit        Muxes := 1     
+	   8 Input    8 Bit        Muxes := 2     
+	   2 Input    7 Bit        Muxes := 12    
+	   8 Input    7 Bit        Muxes := 4     
+	   6 Input    7 Bit        Muxes := 1     
+	   7 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 6     
+	   3 Input    6 Bit        Muxes := 2     
+	   8 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 25    
+	   3 Input    5 Bit        Muxes := 2     
+	  39 Input    5 Bit        Muxes := 2     
+	  36 Input    5 Bit        Muxes := 1     
+	   5 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 21    
+	   7 Input    4 Bit        Muxes := 2     
+	   4 Input    4 Bit        Muxes := 2     
+	   3 Input    4 Bit        Muxes := 4     
+	  24 Input    4 Bit        Muxes := 1     
+	  23 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 91    
+	   8 Input    3 Bit        Muxes := 5     
+	   3 Input    3 Bit        Muxes := 4     
+	   4 Input    3 Bit        Muxes := 6     
+	   7 Input    3 Bit        Muxes := 9     
+	  29 Input    3 Bit        Muxes := 2     
+	  30 Input    3 Bit        Muxes := 1     
+	  40 Input    3 Bit        Muxes := 1     
+	  39 Input    3 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	  11 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 42    
+	  39 Input    2 Bit        Muxes := 4     
+	   3 Input    2 Bit        Muxes := 6     
+	   4 Input    2 Bit        Muxes := 4     
+	   8 Input    2 Bit        Muxes := 1     
+	   7 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 695   
+	   4 Input    1 Bit        Muxes := 46    
+	   8 Input    1 Bit        Muxes := 12    
+	   3 Input    1 Bit        Muxes := 16    
+	   7 Input    1 Bit        Muxes := 12    
+	  39 Input    1 Bit        Muxes := 64    
+	   5 Input    1 Bit        Muxes := 11    
+	   6 Input    1 Bit        Muxes := 5     
+	  24 Input    1 Bit        Muxes := 7     
+	  23 Input    1 Bit        Muxes := 6     
+	  36 Input    1 Bit        Muxes := 5     
+	  14 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design data_mux__GB0 has port P[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port P[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port P[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port P[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port P[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O1[4] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O1[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O1[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O1[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O1[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O2[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O2[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O2[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O2[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O2[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O3[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O3[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O3[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O3[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O3[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O4[4] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O4[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O4[2] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O4[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O4[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O5[4] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O5[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O5[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O5[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O5[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O6[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O6[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O6[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O6[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O6[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O7[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O7[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O7[2] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O7[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O7[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O8[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O8[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O8[2] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O8[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O8[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O9[4] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O9[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O9[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O9[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O9[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O10[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O10[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O10[2] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O10[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O10[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O11[4] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O11[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O11[2] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O11[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O11[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O12[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O12[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O12[2] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O12[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O12[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O13[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O13[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O13[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O13[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O13[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O14[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O14[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O14[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O14[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O14[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O15[4] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O15[3] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O15[2] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O15[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O15[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O16[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O16[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O16[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O16[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O16[0] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O17[4] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O17[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O17[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O17[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O17[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O18[4] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O18[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O18[2] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O18[1] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O18[0] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O19[4] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O19[3] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O19[2] driven by constant 1
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O19[1] driven by constant 0
+WARNING: [Synth 8-3917] design data_mux__GB0 has port O19[0] driven by constant 1
+INFO: [Common 17-14] Message 'Synth 8-3917' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3917' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:00:53 . Memory (MB): peak = 1557.738 ; gain = 743.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++---------------------+----------------------------------------------------+---------------+----------------+
+|Module Name          | RTL Object                                         | Depth x Width | Implemented As | 
++---------------------+----------------------------------------------------+---------------+----------------+
+|protocol_control_fsm | bit_err_disable_receiver                           | 64x1          | LUT            | 
+|canfd_unit           | datamem_write_en                                   | 32x1          | LUT            | 
+|canfd_unit           | scs                                                | 32x1          | LUT            | 
+|canfd_unit           | swr                                                | 32x1          | LUT            | 
+|canfd_unit           | sbe                                                | 32x4          | LUT            | 
+|protocol_control     | protocol_control_fsm_inst/bit_err_disable_receiver | 64x1          | LUT            | 
+|RisCanFd             | datamem_write_en                                   | 32x1          | LUT            | 
+|RisCanFd             | scs                                                | 32x1          | LUT            | 
+|RisCanFd             | swr                                                | 32x1          | LUT            | 
+|RisCanFd             | sbe                                                | 32x4          | LUT            | 
++---------------------+----------------------------------------------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++-----------------------------------------------------------------------+---------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                                                            | RTL Object                                        | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-----------------------------------------------------------------------+---------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|canfdctrli_6/rx_buffer_inst                                            | rx_buffer_ram_inst/rx_buf_RAM_inst/ram_memory_reg | 2 K x 32(READ_FIRST)   | W |   | 2 K x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|canfdctrli_6/\txt_buf_comp_gen[0].txt_buffer_inst/txt_buffer_ram_inst  | txt_buf_ram_inst/ram_memory_reg                   | 20 x 32(READ_FIRST)    | W |   | 20 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|canfdctrli_6/\txt_buf_comp_gen[1].txt_buffer_inst/txt_buffer_ram_inst  | txt_buf_ram_inst/ram_memory_reg                   | 20 x 32(READ_FIRST)    | W |   | 20 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
++-----------------------------------------------------------------------+---------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+------------------------+-----------+----------------------+----------------+
+|Module Name | RTL Object             | Inference | Size (Depth x Width) | Primitives     | 
++------------+------------------------+-----------+----------------------+----------------+
+|RisCanFd    | Data_Memory/ram_reg    | Implied   | 4 K x 32             | RAM64M x 1408  | 
+|RisCanFd    | Program_Memory/ram_reg | Implied   | 4 K x 32             | RAM64M x 1408  | 
++------------+------------------------+-----------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:41 ; elapsed = 00:00:58 . Memory (MB): peak = 1557.738 ; gain = 743.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:00 ; elapsed = 00:01:17 . Memory (MB): peak = 1766.055 ; gain = 952.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-----------------------------------------------------------------------+---------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                                                            | RTL Object                                        | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-----------------------------------------------------------------------+---------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|canfdctrli_6/rx_buffer_inst                                            | rx_buffer_ram_inst/rx_buf_RAM_inst/ram_memory_reg | 2 K x 32(READ_FIRST)   | W |   | 2 K x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|canfdctrli_6/\txt_buf_comp_gen[0].txt_buffer_inst/txt_buffer_ram_inst  | txt_buf_ram_inst/ram_memory_reg                   | 20 x 32(READ_FIRST)    | W |   | 20 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|canfdctrli_6/\txt_buf_comp_gen[1].txt_buffer_inst/txt_buffer_ram_inst  | txt_buf_ram_inst/ram_memory_reg                   | 20 x 32(READ_FIRST)    | W |   | 20 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
++-----------------------------------------------------------------------+---------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++------------+------------------------+-----------+----------------------+----------------+
+|Module Name | RTL Object             | Inference | Size (Depth x Width) | Primitives     | 
++------------+------------------------+-----------+----------------------+----------------+
+|RisCanFd    | Data_Memory/ram_reg    | Implied   | 4 K x 32             | RAM64M x 1408  | 
+|RisCanFd    | Program_Memory/ram_reg | Implied   | 4 K x 32             | RAM64M x 1408  | 
++------------+------------------------+-----------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance cfd_uniti_4/RiscCanFd_CPU/cfd_unit/canfdctrl/rx_buffer_inst/rx_buffer_ram_inst/rx_buf_RAM_inst/ram_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance cfd_uniti_4/RiscCanFd_CPU/cfd_unit/canfdctrl/rx_buffer_inst/rx_buffer_ram_inst/rx_buf_RAM_inst/ram_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance cfd_uniti_4/RiscCanFd_CPU/cfd_unit/canfdctrl/txt_buf_comp_gen[0].txt_buffer_inst/txt_buffer_ram_inst/txt_buf_ram_inst/ram_memory_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance cfd_uniti_4/RiscCanFd_CPU/cfd_unit/canfdctrl/txt_buf_comp_gen[1].txt_buffer_inst/txt_buffer_ram_inst/txt_buf_ram_inst/ram_memory_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:05 ; elapsed = 00:01:25 . Memory (MB): peak = 1779.188 ; gain = 965.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance RiscCanFd_CPU/cfd_unit/canfdctrl/rx_buffer_inst/rx_buffer_ram_inst/rx_buf_RAM_inst/ram_memory_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance RiscCanFd_CPU/cfd_unit/canfdctrl/rx_buffer_inst/rx_buffer_ram_inst/rx_buf_RAM_inst/ram_memory_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance RiscCanFd_CPU/cfd_unit/canfdctrl/txt_buf_comp_gen[0].txt_buffer_inst/txt_buffer_ram_inst/txt_buf_ram_inst/ram_memory_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance RiscCanFd_CPU/cfd_unit/canfdctrl/txt_buf_comp_gen[1].txt_buffer_inst/txt_buffer_ram_inst/txt_buf_ram_inst/ram_memory_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:10 ; elapsed = 00:01:31 . Memory (MB): peak = 1781.332 ; gain = 967.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:11 ; elapsed = 00:01:31 . Memory (MB): peak = 1781.332 ; gain = 967.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:14 ; elapsed = 00:01:34 . Memory (MB): peak = 1781.332 ; gain = 967.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:14 ; elapsed = 00:01:35 . Memory (MB): peak = 1781.332 ; gain = 967.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:14 ; elapsed = 00:01:35 . Memory (MB): peak = 1781.332 ; gain = 967.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:14 ; elapsed = 00:01:35 . Memory (MB): peak = 1781.332 ; gain = 967.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |  1452|
+|3     |LUT1     |  1051|
+|4     |LUT2     |  1698|
+|5     |LUT3     |  4311|
+|6     |LUT4     |  3184|
+|7     |LUT5     |  1658|
+|8     |LUT6     |  5289|
+|9     |MUXF7    |  1574|
+|10    |MUXF8    |   546|
+|11    |RAM64M   |  2288|
+|12    |RAMB18E1 |     2|
+|13    |RAMB36E1 |     2|
+|14    |FDCE     |  1018|
+|15    |FDPE     |    95|
+|16    |FDRE     |  6257|
+|17    |FDSE     |     7|
+|18    |IBUF     |     4|
+|19    |OBUF     |    55|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:14 ; elapsed = 00:01:35 . Memory (MB): peak = 1781.332 ; gain = 967.359
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 107 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:03 ; elapsed = 00:01:31 . Memory (MB): peak = 1781.332 ; gain = 854.129
+Synthesis Optimization Complete : Time (s): cpu = 00:01:15 ; elapsed = 00:01:35 . Memory (MB): peak = 1781.332 ; gain = 967.359
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.646 . Memory (MB): peak = 1781.332 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 5864 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1781.332 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2288 instances were transformed.
+  RAM64M => RAM64M (RAMD64E(x4)): 2288 instances
+
+Synth Design complete, checksum: e0abaf93
+INFO: [Common 17-83] Releasing license: Synthesis
+404 Infos, 244 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:24 ; elapsed = 00:01:51 . Memory (MB): peak = 1781.332 ; gain = 1362.609
+INFO: [Common 17-1381] The checkpoint 'C:/Users/cosmi/Works/RisCanFd/01_RiscCanFd/RiscCanFd.runs/synth_1/RisCanFd.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file RisCanFd_utilization_synth.rpt -pb RisCanFd_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat May  6 12:28:32 2023...

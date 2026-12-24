@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Sat Jun 18 02:15:52 2022
+# Process ID: 20640
+# Current directory: C:/Users/Cosmin/Documents/Dizertatie_220507/Dizertatie/vivado_ws_newest/vivado_ws/RiscCanFd/RiscCanFd.srcs/utils_1/imports/synth_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14776 C:\Users\Cosmin\Documents\Dizertatie_220507\Dizertatie\vivado_ws_newest\vivado_ws\RiscCanFd\RiscCanFd.srcs\utils_1\imports\synth_1\RisCanFd.dcp
+# Log file: C:/Users/Cosmin/Documents/Dizertatie_220507/Dizertatie/vivado_ws_newest/vivado_ws/RiscCanFd/RiscCanFd.srcs/utils_1/imports/synth_1/vivado.log
+# Journal file: C:/Users/Cosmin/Documents/Dizertatie_220507/Dizertatie/vivado_ws_newest/vivado_ws/RiscCanFd/RiscCanFd.srcs/utils_1/imports/synth_1\vivado.jou
+# Running On: DESKTOP-O7GGS4A, OS: Windows, CPU Frequency: 2592 MHz, CPU Physical cores: 4, Host memory: 34179 MB
+#-----------------------------------------------------------
+start_gui
+open_checkpoint C:/Users/Cosmin/Documents/Dizertatie_220507/Dizertatie/vivado_ws_newest/vivado_ws/RiscCanFd/RiscCanFd.srcs/utils_1/imports/synth_1/RisCanFd.dcp
